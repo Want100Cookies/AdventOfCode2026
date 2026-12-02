@@ -1,6 +1,6 @@
 namespace AdventOfCode2026;
 
-internal sealed class Day01 : Day
+public sealed class Day01 : Day
 {
 	public override string Part1(string input)
 	{

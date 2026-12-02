@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../AdventOfCode2026.Tests/AdventOfCode2026.Tests.csproj" Id="f4b19a20-49ec-4770-99c7-81e89143c50e" />
+  <Project Path="AdventOfCode2026.csproj" />
+</Solution>
