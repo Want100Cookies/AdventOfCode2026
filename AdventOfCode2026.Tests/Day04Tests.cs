@@ -14,6 +14,4 @@ internal class Day04Tests
 	{
 		Assert.That(Day04.NeededInstructionsToPrintBarcode(input), Is.EqualTo(output));
 	}
-
-
 }
